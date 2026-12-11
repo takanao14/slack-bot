@@ -8,7 +8,7 @@ require (
 	github.com/slack-go/slack v0.36.0
 	github.com/takanao14/led-image-api v0.2.0
 	golang.org/x/image v0.48.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.85.1
 )
 
 require (
