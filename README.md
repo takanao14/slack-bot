@@ -71,6 +71,10 @@ export DEBUG="true"                                             # Optional; enab
 
 ### Running Locally
 
+Use tokens from a separate development Slack app. Slack delivers each event to only
+one Socket Mode connection, so a local run with the production tokens takes events
+away from the deployed bot.
+
 ```bash
 # Install dependencies
 go mod download
